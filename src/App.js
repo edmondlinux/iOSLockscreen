@@ -296,7 +296,7 @@ const styles = {
     fontWeight: "500",
   },
   time: {
-    fontSize: "125px",
+    fontSize: "130px",
     fontWeight: "bold",
   },
   footerButtonLeft: {
